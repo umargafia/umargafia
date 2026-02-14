@@ -1,27 +1,133 @@
-# 💫 About Me:
-👋 Hi, I'm Umar Gafia<br><br>🚀 Founder & Software Engineer at Gafia Technologies Ltd  <br>💡 Building scalable software solutions  <br>🌍 Based in Nigeria | Shipping globally<br><br> 🧠 About Me<br><br>I'm a software engineer and startup founder focused on building real world solutions in:<br>- 💳 Fintech & Payment Systems<br>- 🛒 Marketplaces & SaaS Platforms<br>- 📱 Mobile & Web Applications<br><br>I currently lead development of multiple products under Gafia Technologies, including:<br>- Sabikuk – Online catering school & chef marketplace  <br>- PayBillsPro – VTU & bill payment platform  <br>- VidBliz – AI-powered tool for generating professional logos, product images, and mockups  <br><br>I enjoy turning complex problems into simple, scalable software.<br><br> 🤝 Open to<br><br>- Startup collaborations  <br>- Technical consulting  <br>- Open-source projects  <br>- SaaS & fintech partnerships  <br><br>⭐️ If you like my work, consider starring my repositories!<br>
+<div align="center">
+  <img src="https://avatars.githubusercontent.com/u/89913996?v=4" width="120" style="border-radius: 50%; border: 2px solid #38bdf8;" alt="Umar Gafia Avatar"/>
+  
+  <h1 style="border-bottom: none;">Hi, I'm <span style="color: #38bdf8;">Umar Gafia</span> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Founder+%26+Software+Engineer;Building+Scalable+Solutions;Fintech+%7C+Marketplaces+%7C+SaaS;Based+in+Nigeria+%7C+Shipping+Globally" alt="Typing SVG" />
+  </a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/omarr__farouq) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/umar-gafia-8aa980229/) 
+  <br/>
+  
+  <a href="https://github.com/umargafia">
+    <img src="https://img.shields.io/github/followers/umargafia?label=Followers&style=social" alt="GitHub Followers" />
+  </a>
+  <a href="https://twitter.com/umargafia">
+    <img src="https://img.shields.io/twitter/follow/umargafia?label=Twitter&style=social" alt="Twitter Follow" />
+  </a>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=umargafia&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=umargafia&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=umargafia&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=umargafia&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h2 style="border-bottom: none;">🚀 About Me</h2>
+      <p>
+        I'm a software engineer and startup founder focused on building <b>real-world solutions</b>. I enjoy turning complex problems into simple, scalable software.
+      </p>
+      <p>
+        🔭 <b>Currently working on:</b><br/>
+        Scaling <b>Gafia Technologies</b> products.
+      </p>
+      <p>
+        🌱 <b>Founding Team at:</b><br/>
+        <a href="#">Sabikuk</a> • <a href="#">PayBillsPro</a> • <a href="#">VidBliz</a>
+      </p>
+      <p>
+        🤝 <b>Open for:</b><br/>
+        Collaborations, Consulting, & SaaS Partnerships.
+      </p>
+      <p>
+        📫 <b>Contact:</b><br/>
+        <a href="mailto:contact@gafia.tech">contact@gafia.tech</a>
+      </p>
+      
+      <h2 style="border-bottom: none;">🌐 Connect</h2>
+      <div align="left">
+        <a href="https://linkedin.com/in/umar-gafia-8aa980229/" target="_blank">
+          <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+        </a>
+        <a href="https://instagram.com/omarr__farouq" target="_blank">
+          <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+        </a>
+        <a href="mailto:contact@gafia.tech">
+          <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+        </a>
+      </div>
+    </td>
+    <td valign="top" width="50%">
+      <h2 style="border-bottom: none;">🛠️ Tech Stack</h2>
+      
+      <p><b>Languages</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JS" />
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TS" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+      </p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=umargafia&limit=5&theme=dark&combine_all_yearly_contributions=true)
+      <p><b>Frontend & Mobile</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/React_Native-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next" />
+        <img src="https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
+      </p>
 
----
-[![](https://visitcount.itsvg.in/api?id=umargafia&icon=0&color=0)](https://visitcount.itsvg.in)
+      <p><b>Backend & Database</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node" />
+        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="Nest" />
+        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" alt="Mongo" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="Postgres" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+      </p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+      <p><b>DevOps & Cloud</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" alt="AWS" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="Actions" />
+      </p>
+    </td>
+
+  </tr>
+</table>
+
+<br/>
+
+<h2 align="center" style="border-bottom: none;">📈 GitHub Stats</h2>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=umargafia&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umargafia&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top Langs" width="40%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=umargafia&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://git.io/streak-stats?user=umargafia&theme=tokyonight&hide_border=true&background=0f172a" alt="Streak" />
+</div>
+
+<br/>
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=38bdf8&height=100&section=footer"/>
+  <br/>
+  <i>Let's build something amazing together.</i>
+</div>
+
+<div align="center">
+  <img src="https://visitcount.itsvg.in/api?id=umargafia&icon=0&color=0" alt="Visitor Count" />
+</div>

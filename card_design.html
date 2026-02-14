@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Umar Gafia - Profile</title>
+    <style>
+      :root {
+        --bg-color: #0f172a;
+        --card-bg: rgba(30, 41, 59, 0.7);
+        --glass-border: rgba(255, 255, 255, 0.1);
+        --text-primary: #f8fafc;
+        --text-secondary: #94a3b8;
+        --accent-color: #38bdf8;
+        --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+        --card-hover-shadow:
+          0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family:
+          'Inter',
+          system-ui,
+          -apple-system,
+          sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-primary);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        background-image:
+          radial-gradient(
+            circle at 10% 20%,
+            rgba(56, 189, 248, 0.1) 0%,
+            transparent 20%
+          ),
+          radial-gradient(
+            circle at 90% 80%,
+            rgba(129, 140, 248, 0.1) 0%,
+            transparent 20%
+          );
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1000px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          grid-template-columns: 300px 1fr;
+        }
+      }
+
+      .glass-card {
+        background: var(--card-bg);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid var(--glass-border);
+        border-radius: 1.5rem;
+        padding: 2rem;
+        box-shadow:
+          0 4px 6px -1px rgba(0, 0, 0, 0.1),
+          0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .glass-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--card-hover-shadow);
+        border-color: rgba(56, 189, 248, 0.3);
+      }
+
+      /* Profile Section */
+      .profile-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: fit-content;
+      }
+
+      .profile-image {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        background: var(--accent-gradient);
+        padding: 4px;
+        margin-bottom: 1.5rem;
+        position: relative;
+      }
+
+      .profile-image img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 4px solid var(--bg-color);
+      }
+
+      .profile-name {
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        background: var(--accent-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .profile-title {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+        line-height: 1.4;
+      }
+
+      .profile-location {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        margin-bottom: 1.5rem;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 1rem;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .social-btn {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        padding: 0.75rem;
+        border-radius: 50%;
+        color: var(--text-primary);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .social-btn:hover {
+        background: var(--accent-gradient);
+        border-color: transparent;
+        transform: scale(1.1);
+      }
+
+      /* Content Section */
+      .content-grid {
+        display: grid;
+        gap: 1.5rem;
+      }
+
+      .section-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        color: var(--text-primary);
+      }
+
+      .section-title::before {
+        content: '';
+        display: block;
+        width: 4px;
+        height: 1.25rem;
+        background: var(--accent-gradient);
+        border-radius: 2px;
+      }
+
+      /* About */
+      .about-text {
+        color: var(--text-secondary);
+        line-height: 1.6;
+        margin-bottom: 1rem;
+      }
+
+      .highlight {
+        color: var(--accent-color);
+        font-weight: 500;
+      }
+
+      /* Tech Stack */
+      .tech-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .tech-badge {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid var(--glass-border);
+        padding: 0.5rem 1rem;
+        border-radius: 2rem;
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s;
+      }
+
+      .tech-badge:hover {
+        background: rgba(56, 189, 248, 0.1);
+        border-color: rgba(56, 189, 248, 0.3);
+        color: var(--accent-color);
+        transform: translateY(-2px);
+      }
+
+      /* Projects */
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+      }
+
+      .project-card {
+        background: rgba(255, 255, 255, 0.02);
+        border-radius: 1rem;
+        padding: 1.25rem;
+        border: 1px solid var(--glass-border);
+        transition: all 0.3s;
+      }
+
+      .project-card:hover {
+        background: rgba(255, 255, 255, 0.05);
+        border-color: rgba(56, 189, 248, 0.3);
+      }
+
+      .project-title {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+        color: var(--text-primary);
+      }
+
+      .project-desc {
+        font-size: 0.85rem;
+        color: var(--text-secondary);
+        line-height: 1.5;
+      }
+
+      /* Stats */
+      .stats-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .stats-img {
+        width: 100%;
+        height: auto;
+        border-radius: 0.5rem;
+        opacity: 0.9;
+        transition: opacity 0.3s;
+      }
+
+      .stats-img:hover {
+        opacity: 1;
+      }
+    </style>
+    <!-- Font Awesome for Icons (using CDN for simplicity in this standalone file) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar / Profile Info -->
+      <aside class="glass-card profile-card">
+        <div class="profile-image">
+          <!-- Placeholder for user avatar, using a generic one or GitHub avatar URL if known. 
+                     Using a generic gradient text avatar for now to look good without external image dependency. -->
+          <div
+            style="
+              width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              border-radius: 50%;
+              background: #1e293b;
+              color: white;
+              font-size: 2rem;
+              font-weight: bold;
+            "
+          >
+            UG
+          </div>
+        </div>
+
+        <h1 class="profile-name">Umar Gafia</h1>
+        <p class="profile-title">
+          Founder & Software Engineer<br />@ Gafia Technologies Ltd
+        </p>
+
+        <div class="profile-location">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Nigeria | Shipping Globally</span>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://github.com/umargafia"
+            class="social-btn"
+            title="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://linkedin.com/in/umar-gafia-8aa980229/"
+            class="social-btn"
+            title="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a
+            href="https://instagram.com/omarr__farouq"
+            class="social-btn"
+            title="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="mailto:contact@gafia.tech" class="social-btn" title="Email"
+            ><i class="fas fa-envelope"></i
+          ></a>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content-grid">
+        <!-- About Section -->
+        <section class="glass-card">
+          <h2 class="section-title">About Me</h2>
+          <p class="about-text">
+            I'm a software engineer and startup founder focused on building
+            <span class="highlight">real-world solutions</span>. I specialize in
+            turning complex problems into simple, scalable software.
+          </p>
+          <div
+            class="projects-grid"
+            style="grid-template-columns: repeat(auto-fit, minmax(140px, 1fr))"
+          >
+            <div class="project-card" style="text-align: center">
+              <i
+                class="fas fa-credit-card"
+                style="font-size: 1.5rem; color: #38bdf8; margin-bottom: 0.5rem"
+              ></i>
+              <h3 class="project-title" style="font-size: 0.9rem">Fintech</h3>
+            </div>
+            <div class="project-card" style="text-align: center">
+              <i
+                class="fas fa-shopping-cart"
+                style="font-size: 1.5rem; color: #818cf8; margin-bottom: 0.5rem"
+              ></i>
+              <h3 class="project-title" style="font-size: 0.9rem">
+                Marketplaces
+              </h3>
+            </div>
+            <div class="project-card" style="text-align: center">
+              <i
+                class="fas fa-mobile-alt"
+                style="font-size: 1.5rem; color: #c084fc; margin-bottom: 0.5rem"
+              ></i>
+              <h3 class="project-title" style="font-size: 0.9rem">
+                Mobile & Web
+              </h3>
+            </div>
+          </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="glass-card">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <h3 class="project-title">Sabikuk</h3>
+              <p class="project-desc">
+                Online catering school & chef marketplace bridging culinary
+                talents.
+              </p>
+            </div>
+            <div class="project-card">
+              <h3 class="project-title">PayBillsPro</h3>
+              <p class="project-desc">
+                Seamless VTU & bill payment platform for everyday transactions.
+              </p>
+            </div>
+            <div class="project-card">
+              <h3 class="project-title">VidBliz</h3>
+              <p class="project-desc">
+                AI-powered tool for generating professional logos and mockups.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section class="glass-card">
+          <h2 class="section-title">Tech Stack</h2>
+          <div class="tech-grid">
+            <span class="tech-badge"><i class="fab fa-js"></i> JavaScript</span>
+            <span class="tech-badge"><i class="fab fa-react"></i> React</span>
+            <span class="tech-badge"
+              ><i class="fab fa-react"></i> React Native</span
+            >
+            <span class="tech-badge"><i class="fas fa-bolt"></i> Next.js</span>
+            <span class="tech-badge"><i class="fas fa-server"></i> NestJS</span>
+            <span class="tech-badge"
+              ><i class="fas fa-database"></i> MongoDB</span
+            >
+            <span class="tech-badge"><i class="fab fa-aws"></i> AWS</span>
+            <span class="tech-badge"><i class="fab fa-docker"></i> Docker</span>
+            <!-- Added a few more for visual density based on README list -->
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Redux</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">Express</span>
+          </div>
+        </section>
+
+        <!-- Stats Highlight (Optional, kept minimal to not clutter) -->
+        <section class="glass-card">
+          <h2 class="section-title">GitHub Activity</h2>
+          <div style="width: 100%; overflow: hidden; border-radius: 0.5rem">
+            <!-- Embedding the stats image directly if internet is available, otherwise this might break in preview without network. 
+                          Using the URL from README. -->
+            <img
+              src="https://github-readme-stats.vercel.app/api?username=umargafia&theme=dark&hide_border=true&bg_color=00000000"
+              alt="Stats"
+              style="width: 100%; max-width: 400px"
+            />
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
